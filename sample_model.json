@@ -1,0 +1,66 @@
+{
+    "name": "SampleModel",
+    "version": "1.0",
+    "meshes": [
+        {
+            "name": "Cube",
+            "type": "cube",
+            "transform": {
+                "position": [0.0, 0.0, 0.0],
+                "rotation": [0.0, 0.0, 0.0],
+                "scale": [1.0, 1.0, 1.0]
+            },
+            "material": {
+                "color": [1.0, 1.0, 1.0]
+            }
+        },
+        {
+            "name": "Sphere",
+            "type": "sphere",
+            "transform": {
+                "position": [2.0, 0.0, 0.0],
+                "rotation": [0.0, 0.0, 0.0],
+                "scale": [0.5, 0.5, 0.5]
+            },
+            "material": {
+                "color": [1.0, 1.0, 1.0]
+            }
+        },
+        {
+            "name": "Cylinder",
+            "type": "cylinder",
+            "transform": {
+                "position": [-2.0, 0.0, 0.0],
+                "rotation": [0.0, 0.0, 0.0],
+                "scale": [1.0, 1.0, 1.0]
+            },
+            "material": {
+                "color": [1.0, 1.0, 1.0]
+            }
+        },
+        {
+            "name": "Cone",
+            "type": "cone",
+            "transform": {
+                "position": [0.0, 0.0, 2.0],
+                "rotation": [0.0, 0.0, 0.0],
+                "scale": [1.0, 1.0, 1.0]
+            },
+            "material": {
+                "color": [1.0, 1.0, 1.0]
+            }
+        },
+        {
+            "name": "Plane",
+            "type": "plane",
+            "transform": {
+                "position": [0.0, -0.5, 0.0],
+                "rotation": [0.0, 0.0, 0.0],
+                "scale": [3.0, 1.0, 3.0]
+            },
+            "material": {
+                "color": [0.8, 0.8, 0.8]
+            }
+        }
+    ]
+}
